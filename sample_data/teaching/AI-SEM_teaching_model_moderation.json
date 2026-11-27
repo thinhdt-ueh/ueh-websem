@@ -1,0 +1,265 @@
+{
+ "format": "pls-sem-web-model",
+ "version": 1,
+ "constructs": [
+  {
+   "id": "sq",
+   "name": "System quality",
+   "mode": "A",
+   "indicators": [
+    "SQ1",
+    "SQ2",
+    "SQ3",
+    "SQ4"
+   ],
+   "x": 80,
+   "y": 40
+  },
+  {
+   "id": "oq",
+   "name": "Output quality",
+   "mode": "A",
+   "indicators": [
+    "OQ1",
+    "OQ2",
+    "OQ3",
+    "OQ4"
+   ],
+   "x": 80,
+   "y": 140
+  },
+  {
+   "id": "pe",
+   "name": "Performance expectancy",
+   "mode": "A",
+   "indicators": [
+    "PE1",
+    "PE2",
+    "PE3"
+   ],
+   "x": 80,
+   "y": 240
+  },
+  {
+   "id": "ee",
+   "name": "Effort expectancy",
+   "mode": "A",
+   "indicators": [
+    "EE1",
+    "EE2",
+    "EE3"
+   ],
+   "x": 80,
+   "y": 340
+  },
+  {
+   "id": "ttf",
+   "name": "Task–technology fit",
+   "mode": "A",
+   "indicators": [
+    "TTF1",
+    "TTF2",
+    "TTF3"
+   ],
+   "x": 80,
+   "y": 440
+  },
+  {
+   "id": "tai",
+   "name": "Trust in AI",
+   "mode": "A",
+   "indicators": [
+    "TAI1",
+    "TAI2",
+    "TAI3",
+    "TAI4"
+   ],
+   "x": 80,
+   "y": 540
+  },
+  {
+   "id": "pr",
+   "name": "Perceived risk",
+   "mode": "A",
+   "indicators": [
+    "PR1",
+    "PR2",
+    "PR3",
+    "PR4"
+   ],
+   "x": 80,
+   "y": 640
+  },
+  {
+   "id": "pv",
+   "name": "Price value",
+   "mode": "A",
+   "indicators": [
+    "PV1",
+    "PV2",
+    "PV3"
+   ],
+   "x": 80,
+   "y": 740
+  },
+  {
+   "id": "ci",
+   "name": "Continuance intention",
+   "mode": "A",
+   "indicators": [
+    "CI1",
+    "CI2",
+    "CI3"
+   ],
+   "x": 420,
+   "y": 390
+  },
+  {
+   "id": "use",
+   "name": "Use of AI-SEM",
+   "mode": "A",
+   "indicators": [
+    "USE1",
+    "USE2",
+    "USE3"
+   ],
+   "x": 660,
+   "y": 390
+  },
+  {
+   "id": "prc",
+   "name": "Perceived research capability",
+   "mode": "A",
+   "indicators": [
+    "PRC1",
+    "PRC2",
+    "PRC3",
+    "PRC4"
+   ],
+   "x": 900,
+   "y": 160
+  },
+  {
+   "id": "rp",
+   "name": "Research productivity",
+   "mode": "A",
+   "indicators": [
+    "RP1",
+    "RP2",
+    "RP3"
+   ],
+   "x": 1140,
+   "y": 390
+  },
+  {
+   "id": "sdt",
+   "name": "Sustainable digital transformation",
+   "mode": "A",
+   "indicators": [
+    "SDT_E1",
+    "SDT_E2",
+    "SDT_E3",
+    "SDT_S1",
+    "SDT_S2",
+    "SDT_S3",
+    "SDT_N1",
+    "SDT_N2",
+    "SDT_N3"
+   ],
+   "x": 900,
+   "y": 640
+  },
+  {
+   "id": "sb",
+   "name": "Statistical background",
+   "mode": "A",
+   "indicators": [
+    "SB1",
+    "SB2",
+    "SB3"
+   ],
+   "x": 420,
+   "y": 640
+  },
+  {
+   "id": "ee_x_sb",
+   "name": "Effort expectancy x Statistical background",
+   "mode": "I",
+   "indicators": [],
+   "interaction_of": [
+    "ee",
+    "sb"
+   ],
+   "calc_method": "two_stage",
+   "product_term_generation": "standardized",
+   "x": 420,
+   "y": 160
+  }
+ ],
+ "paths": [
+  {
+   "source": "sq",
+   "target": "ci"
+  },
+  {
+   "source": "oq",
+   "target": "ci"
+  },
+  {
+   "source": "pe",
+   "target": "ci"
+  },
+  {
+   "source": "ee",
+   "target": "ci"
+  },
+  {
+   "source": "ttf",
+   "target": "ci"
+  },
+  {
+   "source": "tai",
+   "target": "ci"
+  },
+  {
+   "source": "pr",
+   "target": "ci"
+  },
+  {
+   "source": "pv",
+   "target": "ci"
+  },
+  {
+   "source": "ci",
+   "target": "use"
+  },
+  {
+   "source": "use",
+   "target": "prc"
+  },
+  {
+   "source": "use",
+   "target": "rp"
+  },
+  {
+   "source": "use",
+   "target": "sdt"
+  },
+  {
+   "source": "prc",
+   "target": "rp"
+  },
+  {
+   "source": "prc",
+   "target": "sdt"
+  },
+  {
+   "source": "sb",
+   "target": "ci"
+  },
+  {
+   "source": "ee_x_sb",
+   "target": "ci"
+  }
+ ]
+}

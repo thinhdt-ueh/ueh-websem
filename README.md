@@ -218,7 +218,7 @@ static/js/              Front end: app.js (orchestration), diagram.js (canvas ed
                         i18n.js (UI translation catalog), per-page scripts
 static/docs/            User guide, handbook and screenshots
 templates/              Main page and standalone result pages
-sample_data/            TAM sample dataset
+sample_data/            TAM sample datasets; teaching/ holds a simulated teaching dataset and models
 scripts/                Sample-data generation, smoke tests, screenshot capture
 tests/                  pytest suite
 ```
